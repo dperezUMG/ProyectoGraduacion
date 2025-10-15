@@ -1,0 +1,3177 @@
+{
+  "name": "SemanticModel",
+  "compatibilityLevel": 1200,
+  "model": {
+    "culture": "es-GT",
+    "dataSources": [
+      {
+        "name": "ORCL - GNC y ADN",
+        "connectionString": "Provider=OraOLEDB.Oracle.1;Data Source=CENTRAL;Persist Security Info=True;User ID=LOGISTIKA",
+        "impersonationMode": "impersonateServiceAccount",
+        "annotations": [
+          {
+            "name": "ConnectionEditUISource",
+            "value": "Others"
+          }
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "name": "DIM_TIENDA_GNC",
+        "columns": [
+          {
+            "name": "BODEGA",
+            "dataType": "double",
+            "sourceColumn": "BODEGA",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "TIENDA",
+            "dataType": "string",
+            "sourceColumn": "TIENDA",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "NOMBRE",
+            "dataType": "string",
+            "sourceColumn": "NOMBRE",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "ESTADO",
+            "dataType": "string",
+            "sourceColumn": "ESTADO",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "TAMANIO",
+            "dataType": "string",
+            "sourceColumn": "TAMANIO",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "UBICACION",
+            "dataType": "string",
+            "sourceColumn": "UBICACION",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "REGION",
+            "dataType": "string",
+            "sourceColumn": "REGION",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "FORMATO",
+            "dataType": "string",
+            "sourceColumn": "FORMATO",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "METROS2_TIENDA",
+            "dataType": "double",
+            "sourceColumn": "METROS2_TIENDA",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "MT2_RETAIL",
+            "dataType": "double",
+            "sourceColumn": "MT2_RETAIL",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "CLUSTER",
+            "dataType": "string",
+            "sourceColumn": "CLUSTER",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "SECTOR",
+            "dataType": "string",
+            "sourceColumn": "SECTOR",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "NO_POS",
+            "dataType": "double",
+            "sourceColumn": "NO_POS",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "NO_EMPLEADOS",
+            "dataType": "double",
+            "sourceColumn": "NO_EMPLEADOS",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "FECHA_CREACION",
+            "dataType": "dateTime",
+            "sourceColumn": "FECHA_CREACION",
+            "formatString": "General Date",
+            "sourceProviderType": "Date"
+          },
+          {
+            "name": "FECHA_CIERRE",
+            "dataType": "dateTime",
+            "sourceColumn": "FECHA_CIERRE",
+            "formatString": "General Date",
+            "sourceProviderType": "Date"
+          },
+          {
+            "name": "TIENDA_HUB",
+            "dataType": "string",
+            "sourceColumn": "TIENDA_HUB",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "METROS_LINEALES",
+            "dataType": "double",
+            "sourceColumn": "METROS_LINEALES",
+            "sourceProviderType": "Decimal"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DIM_TIENDA_GNC",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": [
+                "SELECT *",
+                "FROM LOGISTIKA.VW_DIM_TIENDA_GNC"
+              ],
+              "dataSource": "ORCL - GNC y ADN"
+            },
+            "annotations": [
+              {
+                "name": "QueryEditorSerialization",
+                "value": [
+                  "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+                  "FROM LOGISTIKA.VW_DIM_TIENDA_GNC</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+                ]
+              }
+            ]
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": [
+              "SELECT *",
+              "FROM LOGISTIKA.VW_DIM_TIENDA_GNC"
+            ]
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "DIM_TIENDA_GNC"
+          },
+          {
+            "name": "QueryEditorSerialization",
+            "value": [
+              "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+              "FROM LOGISTIKA.VW_DIM_TIENDA_GNC</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "DIM_TIENDA_ADN",
+        "columns": [
+          {
+            "name": "BODEGA",
+            "dataType": "double",
+            "sourceColumn": "BODEGA",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "TIENDA",
+            "dataType": "string",
+            "sourceColumn": "TIENDA",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "NOMBRE",
+            "dataType": "string",
+            "sourceColumn": "NOMBRE",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "ESTADO",
+            "dataType": "string",
+            "sourceColumn": "ESTADO",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "TAMANIO",
+            "dataType": "string",
+            "sourceColumn": "TAMANIO",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "UBICACION",
+            "dataType": "string",
+            "sourceColumn": "UBICACION",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "REGION",
+            "dataType": "string",
+            "sourceColumn": "REGION",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "FORMATO",
+            "dataType": "string",
+            "sourceColumn": "FORMATO",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "METROS2_TIENDA",
+            "dataType": "double",
+            "sourceColumn": "METROS2_TIENDA",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "MT2_RETAIL",
+            "dataType": "double",
+            "sourceColumn": "MT2_RETAIL",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "CLUSTER",
+            "dataType": "string",
+            "sourceColumn": "CLUSTER",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "SECTOR",
+            "dataType": "string",
+            "sourceColumn": "SECTOR",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "NO_POS",
+            "dataType": "double",
+            "sourceColumn": "NO_POS",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "NO_EMPLEADOS",
+            "dataType": "double",
+            "sourceColumn": "NO_EMPLEADOS",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "FECHA_CREACION",
+            "dataType": "dateTime",
+            "sourceColumn": "FECHA_CREACION",
+            "formatString": "General Date",
+            "sourceProviderType": "Date"
+          },
+          {
+            "name": "FECHA_CIERRE",
+            "dataType": "dateTime",
+            "sourceColumn": "FECHA_CIERRE",
+            "formatString": "General Date",
+            "sourceProviderType": "Date"
+          },
+          {
+            "name": "TIENDA_HUB",
+            "dataType": "string",
+            "sourceColumn": "TIENDA_HUB",
+            "sourceProviderType": "VarChar"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DIM_TIENDA_ADN",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": [
+                "SELECT *",
+                "FROM ARCA.VW_DIM_TIENDA_ADN"
+              ],
+              "dataSource": "ORCL - GNC y ADN"
+            },
+            "annotations": [
+              {
+                "name": "QueryEditorSerialization",
+                "value": [
+                  "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+                  "FROM ARCA.VW_DIM_TIENDA_ADN</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+                ]
+              }
+            ]
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": [
+              "SELECT *",
+              "FROM ARCA.VW_DIM_TIENDA_ADN"
+            ]
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "DIM_TIENDA_ADN"
+          },
+          {
+            "name": "QueryEditorSerialization",
+            "value": [
+              "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+              "FROM ARCA.VW_DIM_TIENDA_ADN</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "FACT_COMPRAS_GNC",
+        "columns": [
+          {
+            "name": "FECHA",
+            "dataType": "dateTime",
+            "sourceColumn": "FECHA",
+            "formatString": "General Date",
+            "sourceProviderType": "Date"
+          },
+          {
+            "name": "ORDEN_COMPRA",
+            "dataType": "string",
+            "sourceColumn": "ORDEN_COMPRA",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "CODIGO_PROVEEDOR",
+            "dataType": "string",
+            "sourceColumn": "CODIGO_PROVEEDOR",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "NOMBRE_PROVEEDOR",
+            "dataType": "string",
+            "sourceColumn": "NOMBRE_PROVEEDOR",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "ESTADO",
+            "dataType": "string",
+            "sourceColumn": "ESTADO",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "MONEDA",
+            "dataType": "string",
+            "sourceColumn": "MONEDA",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "SKU",
+            "dataType": "string",
+            "sourceColumn": "SKU",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "SKU_INTERNO",
+            "dataType": "double",
+            "sourceColumn": "SKU_INTERNO",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "UNIDADES",
+            "dataType": "double",
+            "sourceColumn": "UNIDADES",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "PRECIO_UNITARIO",
+            "dataType": "double",
+            "sourceColumn": "PRECIO_UNITARIO",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "TOTAL_LINEA",
+            "dataType": "double",
+            "sourceColumn": "TOTAL_LINEA",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "FECHA_RECEPCION",
+            "dataType": "dateTime",
+            "sourceColumn": "FECHA_RECEPCION",
+            "formatString": "General Date",
+            "sourceProviderType": "Date"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FACT_COMPRAS_GNC",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": [
+                "SELECT *",
+                "FROM LOGISTIKA.VW_FACT_COMPRAS_GNC"
+              ],
+              "dataSource": "ORCL - GNC y ADN"
+            },
+            "annotations": [
+              {
+                "name": "QueryEditorSerialization",
+                "value": [
+                  "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+                  "FROM LOGISTIKA.VW_FACT_COMPRAS_GNC</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+                ]
+              }
+            ]
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": [
+              "SELECT *",
+              "FROM LOGISTIKA.VW_FACT_COMPRAS_GNC"
+            ]
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "FACT_COMPRAS_GNC"
+          },
+          {
+            "name": "QueryEditorSerialization",
+            "value": [
+              "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+              "FROM LOGISTIKA.VW_FACT_COMPRAS_GNC</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "FACT_COMPRAS_ADN",
+        "columns": [
+          {
+            "name": "FECHA",
+            "dataType": "dateTime",
+            "sourceColumn": "FECHA",
+            "formatString": "General Date",
+            "sourceProviderType": "Date"
+          },
+          {
+            "name": "ORDEN_COMPRA",
+            "dataType": "string",
+            "sourceColumn": "ORDEN_COMPRA",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "CODIGO_PROVEEDOR",
+            "dataType": "string",
+            "sourceColumn": "CODIGO_PROVEEDOR",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "NOMBRE_PROVEEDOR",
+            "dataType": "string",
+            "sourceColumn": "NOMBRE_PROVEEDOR",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "ESTADO",
+            "dataType": "string",
+            "sourceColumn": "ESTADO",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "MONEDA",
+            "dataType": "string",
+            "sourceColumn": "MONEDA",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "SKU",
+            "dataType": "string",
+            "sourceColumn": "SKU",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "SKU_INTERNO",
+            "dataType": "double",
+            "sourceColumn": "SKU_INTERNO",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "UNIDADES",
+            "dataType": "double",
+            "sourceColumn": "UNIDADES",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "PRECIO_UNITARIO",
+            "dataType": "double",
+            "sourceColumn": "PRECIO_UNITARIO",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "TOTAL_LINEA",
+            "dataType": "double",
+            "sourceColumn": "TOTAL_LINEA",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "BODEGA",
+            "dataType": "double",
+            "sourceColumn": "BODEGA",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "FECHA_RECEPCION",
+            "dataType": "dateTime",
+            "sourceColumn": "FECHA_RECEPCION",
+            "formatString": "General Date",
+            "sourceProviderType": "Date"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FACT_COMPRAS_ADN",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": [
+                "SELECT *",
+                "FROM ARCA.VW_FACT_COMPRAS_ADN"
+              ],
+              "dataSource": "ORCL - GNC y ADN"
+            },
+            "annotations": [
+              {
+                "name": "QueryEditorSerialization",
+                "value": [
+                  "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+                  "FROM ARCA.VW_FACT_COMPRAS_ADN</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+                ]
+              }
+            ]
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": [
+              "SELECT *",
+              "FROM ARCA.VW_FACT_COMPRAS_ADN"
+            ]
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "FACT_COMPRAS_ADN"
+          },
+          {
+            "name": "QueryEditorSerialization",
+            "value": [
+              "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+              "FROM ARCA.VW_FACT_COMPRAS_ADN</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "DIM_SKU_ADN",
+        "columns": [
+          {
+            "name": "SKU_INTERNO",
+            "dataType": "double",
+            "sourceColumn": "SKU_INTERNO",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "SKU",
+            "dataType": "string",
+            "sourceColumn": "SKU",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "DESCRIPCION",
+            "dataType": "string",
+            "sourceColumn": "DESCRIPCION",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "CODIGO_BARRAS",
+            "dataType": "string",
+            "sourceColumn": "CODIGO_BARRAS",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "SKU_PADRE",
+            "dataType": "double",
+            "sourceColumn": "SKU_PADRE",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "COMPRABLE",
+            "dataType": "string",
+            "sourceColumn": "COMPRABLE",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "VENDIBLE",
+            "dataType": "string",
+            "sourceColumn": "VENDIBLE",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "ACTIVO",
+            "dataType": "string",
+            "sourceColumn": "ACTIVO",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "SKU_ALTERNO_PADRE",
+            "dataType": "string",
+            "sourceColumn": "SKU_ALTERNO_PADRE",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "DESCRIPCION_PADRE",
+            "dataType": "string",
+            "sourceColumn": "DESCRIPCION_PADRE",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "NIVEL_1",
+            "dataType": "string",
+            "sourceColumn": "NIVEL_1",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "ID_NIVEL_1",
+            "dataType": "double",
+            "sourceColumn": "ID_NIVEL_1",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "NIVEL_2",
+            "dataType": "string",
+            "sourceColumn": "NIVEL_2",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "ID_NIVEL_2",
+            "dataType": "double",
+            "sourceColumn": "ID_NIVEL_2",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "NIVEL_3",
+            "dataType": "string",
+            "sourceColumn": "NIVEL_3",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "ID_NIVEL_3",
+            "dataType": "double",
+            "sourceColumn": "ID_NIVEL_3",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "NIVEL_4",
+            "dataType": "string",
+            "sourceColumn": "NIVEL_4",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "ID_NIVEL_4",
+            "dataType": "double",
+            "sourceColumn": "ID_NIVEL_4",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "NIVEL_5",
+            "dataType": "string",
+            "sourceColumn": "NIVEL_5",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "ID_NIVEL_5",
+            "dataType": "double",
+            "sourceColumn": "ID_NIVEL_5",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "CLASIFICACION_ABC",
+            "dataType": "string",
+            "sourceColumn": "CLASIFICACION_ABC",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "TIPIFICACION",
+            "dataType": "string",
+            "sourceColumn": "TIPIFICACION",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "ID_TIPIFICACION",
+            "dataType": "double",
+            "sourceColumn": "ID_TIPIFICACION",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "ID_PROVEEDOR",
+            "dataType": "double",
+            "sourceColumn": "ID_PROVEEDOR",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "PAIS_ORIGEN",
+            "dataType": "string",
+            "sourceColumn": "PAIS_ORIGEN",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "PRECIO_BASE",
+            "dataType": "double",
+            "sourceColumn": "PRECIO_BASE",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "CST_PROMEDIO_O_ULTI_COSTO",
+            "dataType": "double",
+            "sourceColumn": "CST_PROMEDIO_O_ULTI_COSTO",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "FECHA_PRIMER_INGRESO",
+            "dataType": "dateTime",
+            "sourceColumn": "FECHA_PRIMER_INGRESO",
+            "formatString": "General Date",
+            "sourceProviderType": "Date"
+          },
+          {
+            "name": "FECHA_ULTIMO_INGRESO",
+            "dataType": "dateTime",
+            "sourceColumn": "FECHA_ULTIMO_INGRESO",
+            "formatString": "General Date",
+            "sourceProviderType": "Date"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DIM_SKU_ADN",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": [
+                "SELECT *",
+                "FROM ARCA.VW_DIM_SKU_ADN"
+              ],
+              "dataSource": "ORCL - GNC y ADN"
+            },
+            "annotations": [
+              {
+                "name": "QueryEditorSerialization",
+                "value": [
+                  "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+                  "FROM ARCA.VW_DIM_SKU_ADN</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+                ]
+              }
+            ]
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": [
+              "SELECT *",
+              "FROM ARCA.VW_DIM_SKU_ADN"
+            ]
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "DIM_SKU_ADN"
+          },
+          {
+            "name": "QueryEditorSerialization",
+            "value": [
+              "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+              "FROM ARCA.VW_DIM_SKU_ADN</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "FACT_INVENTARIO_GNC",
+        "columns": [
+          {
+            "name": "FECHA",
+            "dataType": "dateTime",
+            "sourceColumn": "FECHA",
+            "formatString": "General Date",
+            "sourceProviderType": "Date"
+          },
+          {
+            "name": "BODEGA",
+            "dataType": "double",
+            "sourceColumn": "BODEGA",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "SKU",
+            "dataType": "string",
+            "sourceColumn": "SKU",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "SKU_INTERNO",
+            "dataType": "double",
+            "sourceColumn": "SKU_INTERNO",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "INVENTARIO_UNIDADES",
+            "dataType": "double",
+            "sourceColumn": "INVENTARIO_UNIDADES",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "INVENTARIO_QTZ",
+            "dataType": "double",
+            "sourceColumn": "INVENTARIO_QTZ",
+            "sourceProviderType": "Decimal"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FACT_INVENTARIO_GNC",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": [
+                "SELECT *",
+                "FROM LOGISTIKA.VW_FACT_INVENTARIO_GNC"
+              ],
+              "dataSource": "ORCL - GNC y ADN"
+            },
+            "annotations": [
+              {
+                "name": "QueryEditorSerialization",
+                "value": [
+                  "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+                  "FROM LOGISTIKA.VW_FACT_INVENTARIO_GNC</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+                ]
+              }
+            ]
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": [
+              "SELECT *",
+              "FROM LOGISTIKA.VW_FACT_INVENTARIO_GNC"
+            ]
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "FACT_INVENTARIO_GNC"
+          },
+          {
+            "name": "QueryEditorSerialization",
+            "value": [
+              "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+              "FROM LOGISTIKA.VW_FACT_INVENTARIO_GNC</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "FACT_INVENTARIO_ADN",
+        "columns": [
+          {
+            "name": "FECHA",
+            "dataType": "dateTime",
+            "sourceColumn": "FECHA",
+            "formatString": "General Date",
+            "sourceProviderType": "Date"
+          },
+          {
+            "name": "BODEGA",
+            "dataType": "double",
+            "sourceColumn": "BODEGA",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "SKU",
+            "dataType": "string",
+            "sourceColumn": "SKU",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "SKU_INTERNO",
+            "dataType": "double",
+            "sourceColumn": "SKU_INTERNO",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "INVENTARIO_UNIDADES",
+            "dataType": "double",
+            "sourceColumn": "INVENTARIO_UNIDADES",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "INVENTARIO_QTZ",
+            "dataType": "double",
+            "sourceColumn": "INVENTARIO_QTZ",
+            "sourceProviderType": "Decimal"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FACT_INVENTARIO_ADN",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": [
+                "SELECT *",
+                "FROM ARCA.VW_FACT_INVENTARIO_ADN"
+              ],
+              "dataSource": "ORCL - GNC y ADN"
+            },
+            "annotations": [
+              {
+                "name": "QueryEditorSerialization",
+                "value": [
+                  "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+                  "FROM ARCA.VW_FACT_INVENTARIO_ADN</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+                ]
+              }
+            ]
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": [
+              "SELECT *",
+              "FROM ARCA.VW_FACT_INVENTARIO_ADN"
+            ]
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "FACT_INVENTARIO_ADN"
+          },
+          {
+            "name": "QueryEditorSerialization",
+            "value": [
+              "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+              "FROM ARCA.VW_FACT_INVENTARIO_ADN</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "DIM_PERIODO",
+        "dataCategory": "Time",
+        "columns": [
+          {
+            "name": "FECHA",
+            "dataType": "dateTime",
+            "isKey": true,
+            "sourceColumn": "FECHA",
+            "formatString": "General Date",
+            "sourceProviderType": "Date"
+          },
+          {
+            "name": "ANIO",
+            "dataType": "double",
+            "sourceColumn": "ANIO",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "TRIMESTRE",
+            "dataType": "string",
+            "sourceColumn": "TRIMESTRE",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "MES",
+            "dataType": "double",
+            "sourceColumn": "MES",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "NUMERO_SEMANA",
+            "dataType": "double",
+            "sourceColumn": "NUMERO_SEMANA",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "DIA",
+            "dataType": "double",
+            "sourceColumn": "DIA",
+            "sourceProviderType": "Decimal"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DIM_PERIODO",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": [
+                "SELECT *",
+                "FROM LOGISTIKA.VW_DIM_PERIODO"
+              ],
+              "dataSource": "ORCL - GNC y ADN"
+            },
+            "annotations": [
+              {
+                "name": "QueryEditorSerialization",
+                "value": [
+                  "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+                  "FROM LOGISTIKA.VW_DIM_PERIODO</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+                ]
+              }
+            ]
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": [
+              "SELECT *",
+              "FROM LOGISTIKA.VW_DIM_PERIODO"
+            ]
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "DIM_PERIODO"
+          },
+          {
+            "name": "QueryEditorSerialization",
+            "value": [
+              "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+              "FROM LOGISTIKA.VW_DIM_PERIODO</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "DIM_PROVEEDOR_GNC",
+        "columns": [
+          {
+            "name": "ID",
+            "dataType": "double",
+            "sourceColumn": "ID",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "NIT",
+            "dataType": "string",
+            "sourceColumn": "NIT",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "NOMBRE_PROVEEDOR",
+            "dataType": "string",
+            "sourceColumn": "NOMBRE_PROVEEDOR",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "LEADTIME",
+            "dataType": "double",
+            "sourceColumn": "LEADTIME",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "FRECUENCIA_COMPRA",
+            "dataType": "double",
+            "sourceColumn": "FRECUENCIA_COMPRA",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "TIPO_DESPACHO",
+            "dataType": "string",
+            "sourceColumn": "TIPO_DESPACHO",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "MONEDA",
+            "dataType": "string",
+            "sourceColumn": "MONEDA",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "LOCAL_O_IMPORTADO",
+            "dataType": "string",
+            "sourceColumn": "LOCAL_O_IMPORTADO",
+            "sourceProviderType": "VarChar"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DIM_PROVEEDOR_GNC",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": [
+                "SELECT *",
+                "FROM LOGISTIKA.VW_DIM_PROVEEDOR_GNC"
+              ],
+              "dataSource": "ORCL - GNC y ADN"
+            },
+            "annotations": [
+              {
+                "name": "QueryEditorSerialization",
+                "value": [
+                  "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+                  "FROM LOGISTIKA.VW_DIM_PROVEEDOR_GNC</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+                ]
+              }
+            ]
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": [
+              "SELECT *",
+              "FROM LOGISTIKA.VW_DIM_PROVEEDOR_GNC"
+            ]
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "DIM_PROVEEDOR_GNC"
+          },
+          {
+            "name": "QueryEditorSerialization",
+            "value": [
+              "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+              "FROM LOGISTIKA.VW_DIM_PROVEEDOR_GNC</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "DIM_PROVEEDOR_ADN",
+        "columns": [
+          {
+            "name": "ID",
+            "dataType": "double",
+            "sourceColumn": "ID",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "NIT",
+            "dataType": "string",
+            "sourceColumn": "NIT",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "NOMBRE_PROVEEDOR",
+            "dataType": "string",
+            "sourceColumn": "NOMBRE_PROVEEDOR",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "LEADTIME",
+            "dataType": "double",
+            "sourceColumn": "LEADTIME",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "FRECUENCIA_COMPRA",
+            "dataType": "double",
+            "sourceColumn": "FRECUENCIA_COMPRA",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "TIPO_DESPACHO",
+            "dataType": "string",
+            "sourceColumn": "TIPO_DESPACHO",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "MONEDA",
+            "dataType": "string",
+            "sourceColumn": "MONEDA",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "LOCAL_O_IMPORTADO",
+            "dataType": "string",
+            "sourceColumn": "LOCAL_O_IMPORTADO",
+            "sourceProviderType": "VarChar"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DIM_PROVEEDOR_ADN",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": [
+                "SELECT *",
+                "FROM ARCA.VW_DIM_PROVEEDOR_ADN"
+              ],
+              "dataSource": "ORCL - GNC y ADN"
+            },
+            "annotations": [
+              {
+                "name": "QueryEditorSerialization",
+                "value": [
+                  "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+                  "FROM ARCA.VW_DIM_PROVEEDOR_ADN</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+                ]
+              }
+            ]
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": [
+              "SELECT *",
+              "FROM ARCA.VW_DIM_PROVEEDOR_ADN"
+            ]
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "DIM_PROVEEDOR_ADN"
+          },
+          {
+            "name": "QueryEditorSerialization",
+            "value": [
+              "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+              "FROM ARCA.VW_DIM_PROVEEDOR_ADN</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "FACT_INDICADORES_CONSOLIDADOS_ADN",
+        "columns": [
+          {
+            "name": "FECHA",
+            "dataType": "dateTime",
+            "sourceColumn": "FECHA",
+            "formatString": "General Date",
+            "sourceProviderType": "Date"
+          },
+          {
+            "name": "BODEGA",
+            "dataType": "double",
+            "sourceColumn": "BODEGA",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "VENTA_NETA_12_MESES",
+            "dataType": "double",
+            "sourceColumn": "VENTA_NETA_12_MESES",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "COSTO_12_MESES",
+            "dataType": "double",
+            "sourceColumn": "COSTO_12_MESES",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "UNIDADES_12_MESES",
+            "dataType": "double",
+            "sourceColumn": "UNIDADES_12_MESES",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "INV_QTZ_PROM_12_MESES",
+            "dataType": "double",
+            "sourceColumn": "INV_QTZ_PROM_12_MESES",
+            "sourceProviderType": "Decimal"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FACT_INDICADORES_CONSOLIDADOS_ADN",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": [
+                "SELECT *",
+                "FROM ARCA.VW_FACT_IND_CONSOLIDADOS_ADN"
+              ],
+              "dataSource": "ORCL - GNC y ADN"
+            },
+            "annotations": [
+              {
+                "name": "QueryEditorSerialization",
+                "value": [
+                  "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+                  "FROM ARCA.VW_FACT_IND_CONSOLIDADOS_ADN</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+                ]
+              }
+            ]
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": [
+              "SELECT *",
+              "FROM ARCA.VW_FACT_IND_CONSOLIDADOS_ADN"
+            ]
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "FACT_INDICADORES_CONSOLIDADOS_ADN"
+          },
+          {
+            "name": "QueryEditorSerialization",
+            "value": [
+              "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+              "FROM ARCA.VW_FACT_IND_CONSOLIDADOS_ADN</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "FACT_INDICADORES_CONSOLIDADOS_GNC",
+        "columns": [
+          {
+            "name": "FECHA",
+            "dataType": "dateTime",
+            "sourceColumn": "FECHA",
+            "formatString": "General Date",
+            "sourceProviderType": "Date"
+          },
+          {
+            "name": "BODEGA",
+            "dataType": "double",
+            "sourceColumn": "BODEGA",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "VENTA_NETA_12_MESES",
+            "dataType": "double",
+            "sourceColumn": "VENTA_NETA_12_MESES",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "COSTO_12_MESES",
+            "dataType": "double",
+            "sourceColumn": "COSTO_12_MESES",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "UNIDADES_12_MESES",
+            "dataType": "double",
+            "sourceColumn": "UNIDADES_12_MESES",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "INV_QTZ_PROM_12_MESES",
+            "dataType": "double",
+            "sourceColumn": "INV_QTZ_PROM_12_MESES",
+            "sourceProviderType": "Decimal"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FACT_INDICADORES_CONSOLIDADOS_GNC",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": [
+                "SELECT *",
+                "FROM LOGISTIKA.VW_FACT_IND_CONSOLIDADOS_GNC"
+              ],
+              "dataSource": "ORCL - GNC y ADN"
+            },
+            "annotations": [
+              {
+                "name": "QueryEditorSerialization",
+                "value": [
+                  "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+                  "FROM LOGISTIKA.VW_FACT_IND_CONSOLIDADOS_GNC</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+                ]
+              }
+            ]
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": [
+              "SELECT *",
+              "FROM LOGISTIKA.VW_FACT_IND_CONSOLIDADOS_GNC"
+            ]
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "FACT_INDICADORES_CONSOLIDADOS_GNC"
+          },
+          {
+            "name": "QueryEditorSerialization",
+            "value": [
+              "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+              "FROM LOGISTIKA.VW_FACT_IND_CONSOLIDADOS_GNC</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "FACT_PRESUPUESTO_GNC",
+        "columns": [
+          {
+            "name": "BODEGA",
+            "dataType": "double",
+            "sourceColumn": "BODEGA",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "ANIO",
+            "dataType": "double",
+            "sourceColumn": "ANIO",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "MES",
+            "dataType": "double",
+            "sourceColumn": "MES",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "PRESUPUESTO",
+            "dataType": "double",
+            "sourceColumn": "PRESUPUESTO",
+            "sourceProviderType": "Decimal"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FACT_PRESUPUESTO_GNC",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": [
+                "SELECT * ",
+                "FROM LOGISTIKA.VW_FACT_PRESUPUESTO_GNC"
+              ],
+              "dataSource": "ORCL - GNC y ADN"
+            },
+            "annotations": [
+              {
+                "name": "QueryEditorSerialization",
+                "value": [
+                  "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT * ",
+                  "FROM LOGISTIKA.VW_FACT_PRESUPUESTO_GNC</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+                ]
+              }
+            ]
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": [
+              "SELECT * ",
+              "FROM LOGISTIKA.VW_FACT_PRESUPUESTO_GNC"
+            ]
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "FACT_PRESUPUESTO_GNC"
+          },
+          {
+            "name": "QueryEditorSerialization",
+            "value": [
+              "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT * ",
+              "FROM LOGISTIKA.VW_FACT_PRESUPUESTO_GNC</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "FACT_PROYECCION_GNC",
+        "columns": [
+          {
+            "name": "BODEGA",
+            "dataType": "double",
+            "sourceColumn": "BODEGA",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "FECHA",
+            "dataType": "dateTime",
+            "sourceColumn": "FECHA",
+            "formatString": "General Date",
+            "sourceProviderType": "Date"
+          },
+          {
+            "name": "ANIO",
+            "dataType": "double",
+            "sourceColumn": "ANIO",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "MES",
+            "dataType": "double",
+            "sourceColumn": "MES",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "PLP_QTZ",
+            "dataType": "double",
+            "sourceColumn": "PLP_QTZ",
+            "sourceProviderType": "Decimal"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FACT_PROYECCION_GNC",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": [
+                "SELECT * ",
+                "FROM LOGISTIKA.VW_FACT_PROYECCION_GNC"
+              ],
+              "dataSource": "ORCL - GNC y ADN"
+            },
+            "annotations": [
+              {
+                "name": "QueryEditorSerialization",
+                "value": [
+                  "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT * ",
+                  "FROM LOGISTIKA.VW_FACT_PROYECCION_GNC</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+                ]
+              }
+            ]
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": [
+              "SELECT * ",
+              "FROM LOGISTIKA.VW_FACT_PROYECCION_GNC"
+            ]
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "FACT_PROYECCION_GNC"
+          },
+          {
+            "name": "QueryEditorSerialization",
+            "value": [
+              "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT * ",
+              "FROM LOGISTIKA.VW_FACT_PROYECCION_GNC</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "FACT_PRESUPUESTO_ADN",
+        "columns": [
+          {
+            "name": "BODEGA",
+            "dataType": "double",
+            "sourceColumn": "BODEGA",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "ANIO",
+            "dataType": "double",
+            "sourceColumn": "ANIO",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "MES",
+            "dataType": "double",
+            "sourceColumn": "MES",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "PRESUPUESTO",
+            "dataType": "double",
+            "sourceColumn": "PRESUPUESTO",
+            "sourceProviderType": "Decimal"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FACT_PRESUPUESTO_ADN",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": [
+                "SELECT * ",
+                "FROM ARCA.VW_FACT_PRESUPUESTO_ADN"
+              ],
+              "dataSource": "ORCL - GNC y ADN"
+            },
+            "annotations": [
+              {
+                "name": "QueryEditorSerialization",
+                "value": [
+                  "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT * ",
+                  "FROM ARCA.VW_FACT_PRESUPUESTO_ADN</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+                ]
+              }
+            ]
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": [
+              "SELECT * ",
+              "FROM ARCA.VW_FACT_PRESUPUESTO_ADN"
+            ]
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "FACT_PRESUPUESTO_ADN"
+          },
+          {
+            "name": "QueryEditorSerialization",
+            "value": [
+              "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT * ",
+              "FROM ARCA.VW_FACT_PRESUPUESTO_ADN</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "FACT_PROYECCION_ADN",
+        "columns": [
+          {
+            "name": "BODEGA",
+            "dataType": "double",
+            "sourceColumn": "BODEGA",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "FECHA",
+            "dataType": "dateTime",
+            "sourceColumn": "FECHA",
+            "formatString": "General Date",
+            "sourceProviderType": "Date"
+          },
+          {
+            "name": "ANIO",
+            "dataType": "double",
+            "sourceColumn": "ANIO",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "MES",
+            "dataType": "double",
+            "sourceColumn": "MES",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "PLP_QTZ",
+            "dataType": "double",
+            "sourceColumn": "PLP_QTZ",
+            "sourceProviderType": "Decimal"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FACT_PROYECCION_ADN",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": [
+                "SELECT * ",
+                "FROM ARCA.VW_FACT_PROYECCION_ADN"
+              ],
+              "dataSource": "ORCL - GNC y ADN"
+            },
+            "annotations": [
+              {
+                "name": "QueryEditorSerialization",
+                "value": [
+                  "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT * ",
+                  "FROM ARCA.VW_FACT_PROYECCION_ADN</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+                ]
+              }
+            ]
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": [
+              "SELECT * ",
+              "FROM ARCA.VW_FACT_PROYECCION_ADN"
+            ]
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "FACT_PROYECCION_ADN"
+          },
+          {
+            "name": "QueryEditorSerialization",
+            "value": [
+              "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT * ",
+              "FROM ARCA.VW_FACT_PROYECCION_ADN</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "FACT_CEROS_GNC",
+        "columns": [
+          {
+            "name": "FECHA",
+            "dataType": "dateTime",
+            "sourceColumn": "FECHA",
+            "formatString": "General Date",
+            "sourceProviderType": "Date"
+          },
+          {
+            "name": "BODEGA",
+            "dataType": "double",
+            "sourceColumn": "BODEGA",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "ABC_REPO",
+            "dataType": "string",
+            "sourceColumn": "ABC_REPO",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "SKU",
+            "dataType": "double",
+            "sourceColumn": "SKU",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "SKUS_CEROS",
+            "dataType": "double",
+            "sourceColumn": "SKUS_CEROS",
+            "sourceProviderType": "Decimal"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FACT_CEROS_GNC",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": [
+                "SELECT *",
+                "FROM LOGISTIKA.FACT_CEROS_GNC"
+              ],
+              "dataSource": "ORCL - GNC y ADN"
+            },
+            "annotations": [
+              {
+                "name": "QueryEditorSerialization",
+                "value": [
+                  "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+                  "FROM LOGISTIKA.FACT_CEROS_GNC</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+                ]
+              }
+            ]
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": [
+              "SELECT *",
+              "FROM LOGISTIKA.FACT_CEROS_GNC"
+            ]
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "FACT_CEROS_GNC"
+          },
+          {
+            "name": "QueryEditorSerialization",
+            "value": [
+              "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+              "FROM LOGISTIKA.FACT_CEROS_GNC</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "FACT_CEROS_ADN",
+        "columns": [
+          {
+            "name": "FECHA",
+            "dataType": "dateTime",
+            "sourceColumn": "FECHA",
+            "formatString": "General Date",
+            "sourceProviderType": "Date"
+          },
+          {
+            "name": "BODEGA",
+            "dataType": "double",
+            "sourceColumn": "BODEGA",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "ABC_REPO",
+            "dataType": "string",
+            "sourceColumn": "ABC_REPO",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "SKU",
+            "dataType": "double",
+            "sourceColumn": "SKU",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "SKUS_CEROS",
+            "dataType": "double",
+            "sourceColumn": "SKUS_CEROS",
+            "sourceProviderType": "Decimal"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FACT_CEROS_ADN",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": [
+                "SELECT *",
+                "FROM ARCA.FACT_CEROS_ADN"
+              ],
+              "dataSource": "ORCL - GNC y ADN"
+            },
+            "annotations": [
+              {
+                "name": "QueryEditorSerialization",
+                "value": [
+                  "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+                  "FROM ARCA.FACT_CEROS_ADN</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+                ]
+              }
+            ]
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": [
+              "SELECT *",
+              "FROM ARCA.FACT_CEROS_ADN"
+            ]
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "FACT_CEROS_ADN"
+          },
+          {
+            "name": "QueryEditorSerialization",
+            "value": [
+              "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+              "FROM ARCA.FACT_CEROS_ADN</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "FACT_SKUS_X_SURTIDO_GNC",
+        "columns": [
+          {
+            "name": "NOMBRE_SURTIDO",
+            "dataType": "string",
+            "sourceColumn": "NOMBRE_SURTIDO",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "SKU_INTERNO",
+            "dataType": "double",
+            "sourceColumn": "SKU_INTERNO",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "SKU",
+            "dataType": "string",
+            "sourceColumn": "SKU",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "DESCRIPCION_SKU",
+            "dataType": "string",
+            "sourceColumn": "DESCRIPCION_SKU",
+            "sourceProviderType": "VarChar"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FACT_SKUS_X_SURTIDO_GNC",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": [
+                "SELECT *",
+                "FROM LOGISTIKA.VW_SKUS_X_SURTIDO_GNC"
+              ],
+              "dataSource": "ORCL - GNC y ADN"
+            },
+            "annotations": [
+              {
+                "name": "QueryEditorSerialization",
+                "value": [
+                  "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+                  "FROM LOGISTIKA.VW_SKUS_X_SURTIDO_GNC</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+                ]
+              }
+            ]
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": [
+              "SELECT *",
+              "FROM LOGISTIKA.VW_SKUS_X_SURTIDO_GNC"
+            ]
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "FACT_SKUS_X_SURTIDO_GNC"
+          },
+          {
+            "name": "QueryEditorSerialization",
+            "value": [
+              "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+              "FROM LOGISTIKA.VW_SKUS_X_SURTIDO_GNC</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "FACT_SKUS_X_SURTIDO_ADN",
+        "columns": [
+          {
+            "name": "NOMBRE_SURTIDO",
+            "dataType": "string",
+            "sourceColumn": "NOMBRE_SURTIDO",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "SKU_INTERNO",
+            "dataType": "double",
+            "sourceColumn": "SKU_INTERNO",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "SKU",
+            "dataType": "string",
+            "sourceColumn": "SKU",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "DESCRIPCION_SKU",
+            "dataType": "string",
+            "sourceColumn": "DESCRIPCION_SKU",
+            "sourceProviderType": "VarChar"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FACT_SKUS_X_SURTIDO_ADN",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": [
+                "SELECT *",
+                "FROM ARCA.VW_SKUS_X_SURTIDO_ADN"
+              ],
+              "dataSource": "ORCL - GNC y ADN"
+            },
+            "annotations": [
+              {
+                "name": "QueryEditorSerialization",
+                "value": [
+                  "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+                  "FROM ARCA.VW_SKUS_X_SURTIDO_ADN</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+                ]
+              }
+            ]
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": [
+              "SELECT *",
+              "FROM ARCA.VW_SKUS_X_SURTIDO_ADN"
+            ]
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "FACT_SKUS_X_SURTIDO_ADN"
+          },
+          {
+            "name": "QueryEditorSerialization",
+            "value": [
+              "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+              "FROM ARCA.VW_SKUS_X_SURTIDO_ADN</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "FACT_VENTAS_GNC",
+        "columns": [
+          {
+            "name": "FECHA",
+            "dataType": "dateTime",
+            "sourceColumn": "FECHA",
+            "formatString": "General Date",
+            "sourceProviderType": "Date"
+          },
+          {
+            "name": "SKU",
+            "dataType": "double",
+            "sourceColumn": "SKU",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "BODEGA",
+            "dataType": "double",
+            "sourceColumn": "BODEGA",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "PRECIO_UNITARIO",
+            "dataType": "double",
+            "sourceColumn": "PRECIO_UNITARIO",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "CANTIDAD",
+            "dataType": "double",
+            "sourceColumn": "CANTIDAD",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "PRECIO_LISTA",
+            "dataType": "double",
+            "sourceColumn": "PRECIO_LISTA",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "VENTA_BRUTA",
+            "dataType": "double",
+            "sourceColumn": "VENTA_BRUTA",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "VENTA_CON_IMPUESTOS",
+            "dataType": "double",
+            "sourceColumn": "VENTA_CON_IMPUESTOS",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "DESCUENTO",
+            "dataType": "double",
+            "sourceColumn": "DESCUENTO",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "UTILIDAD",
+            "dataType": "double",
+            "sourceColumn": "UTILIDAD",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "IMPUESTO",
+            "dataType": "double",
+            "sourceColumn": "IMPUESTO",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "COSTO",
+            "dataType": "double",
+            "sourceColumn": "COSTO",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "COSTO_SIN_IMPUESTOS",
+            "dataType": "double",
+            "sourceColumn": "COSTO_SIN_IMPUESTOS",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "VENTA_NETA",
+            "dataType": "double",
+            "sourceColumn": "VENTA_NETA",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "PERTENECE_SURTIDO",
+            "dataType": "string",
+            "sourceColumn": "PERTENECE_SURTIDO",
+            "sourceProviderType": "VarChar"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FACT_VENTAS_GNC",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": [
+                "SELECT *",
+                "FROM LOGISTIKA.VW_FACT_VENTAS_GNC"
+              ],
+              "dataSource": "ORCL - GNC y ADN"
+            },
+            "annotations": [
+              {
+                "name": "QueryEditorSerialization",
+                "value": [
+                  "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+                  "FROM LOGISTIKA.VW_FACT_VENTAS_GNC</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+                ]
+              }
+            ]
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": [
+              "SELECT *",
+              "FROM LOGISTIKA.VW_FACT_VENTAS_GNC"
+            ]
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "FACT_VENTAS_GNC"
+          },
+          {
+            "name": "QueryEditorSerialization",
+            "value": [
+              "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+              "FROM LOGISTIKA.VW_FACT_VENTAS_GNC</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "FACT_VENTAS_ADN",
+        "columns": [
+          {
+            "name": "FECHA",
+            "dataType": "dateTime",
+            "sourceColumn": "FECHA",
+            "formatString": "General Date",
+            "sourceProviderType": "Date"
+          },
+          {
+            "name": "SKU",
+            "dataType": "double",
+            "sourceColumn": "SKU",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "BODEGA",
+            "dataType": "double",
+            "sourceColumn": "BODEGA",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "PRECIO_UNITARIO",
+            "dataType": "double",
+            "sourceColumn": "PRECIO_UNITARIO",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "CANTIDAD",
+            "dataType": "double",
+            "sourceColumn": "CANTIDAD",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "PRECIO_LISTA",
+            "dataType": "double",
+            "sourceColumn": "PRECIO_LISTA",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "VENTA_BRUTA",
+            "dataType": "double",
+            "sourceColumn": "VENTA_BRUTA",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "VENTA_CON_IMPUESTOS",
+            "dataType": "double",
+            "sourceColumn": "VENTA_CON_IMPUESTOS",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "DESCUENTO",
+            "dataType": "double",
+            "sourceColumn": "DESCUENTO",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "UTILIDAD",
+            "dataType": "double",
+            "sourceColumn": "UTILIDAD",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "IMPUESTO",
+            "dataType": "double",
+            "sourceColumn": "IMPUESTO",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "COSTO",
+            "dataType": "double",
+            "sourceColumn": "COSTO",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "COSTO_SIN_IMPUESTOS",
+            "dataType": "double",
+            "sourceColumn": "COSTO_SIN_IMPUESTOS",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "VENTA_NETA",
+            "dataType": "double",
+            "sourceColumn": "VENTA_NETA",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "PERTENECE_SURTIDO",
+            "dataType": "string",
+            "sourceColumn": "PERTENECE_SURTIDO",
+            "sourceProviderType": "VarChar"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FACT_VENTAS_ADN",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": [
+                "SELECT *",
+                "FROM ARCA.VW_FACT_VENTAS_ADN"
+              ],
+              "dataSource": "ORCL - GNC y ADN"
+            },
+            "annotations": [
+              {
+                "name": "QueryEditorSerialization",
+                "value": [
+                  "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+                  "FROM ARCA.VW_FACT_VENTAS_ADN</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+                ]
+              }
+            ]
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": [
+              "SELECT *",
+              "FROM ARCA.VW_FACT_VENTAS_ADN"
+            ]
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "FACT_VENTAS_ADN"
+          },
+          {
+            "name": "QueryEditorSerialization",
+            "value": [
+              "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+              "FROM ARCA.VW_FACT_VENTAS_ADN</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "FACT_DINA_COMERCIALES_GNC",
+        "columns": [
+          {
+            "name": "DINAMICA_ID",
+            "dataType": "double",
+            "sourceColumn": "DINAMICA_ID",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "NOMBRE",
+            "dataType": "string",
+            "sourceColumn": "NOMBRE",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "TIENE_CASHBACK",
+            "dataType": "string",
+            "sourceColumn": "TIENE_CASHBACK",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "ES_PROGRAMA_LEALTAD",
+            "dataType": "string",
+            "sourceColumn": "ES_PROGRAMA_LEALTAD",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "NOMBRE_DINAMICA",
+            "dataType": "string",
+            "sourceColumn": "NOMBRE_DINAMICA",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "FECHA_INICIO",
+            "dataType": "dateTime",
+            "sourceColumn": "FECHA_INICIO",
+            "formatString": "General Date",
+            "sourceProviderType": "Date"
+          },
+          {
+            "name": "FECHA_FIN",
+            "dataType": "dateTime",
+            "sourceColumn": "FECHA_FIN",
+            "formatString": "General Date",
+            "sourceProviderType": "Date"
+          },
+          {
+            "name": "SKU_INTERNO",
+            "dataType": "double",
+            "sourceColumn": "SKU_INTERNO",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "DESCUENTO_CLIENTE",
+            "dataType": "double",
+            "sourceColumn": "DESCUENTO_CLIENTE",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "DESCUENTO_VM",
+            "dataType": "double",
+            "sourceColumn": "DESCUENTO_VM",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "DESCUENTO_PROVEEDOR",
+            "dataType": "double",
+            "sourceColumn": "DESCUENTO_PROVEEDOR",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "LIFT_UNIDAD",
+            "dataType": "double",
+            "sourceColumn": "LIFT_UNIDAD",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "LIFT_QUETZALES_SN_IVA",
+            "dataType": "double",
+            "sourceColumn": "LIFT_QUETZALES_SN_IVA",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "LIFT_UNIDAD_CALCULADO",
+            "dataType": "double",
+            "sourceColumn": "LIFT_UNIDAD_CALCULADO",
+            "sourceProviderType": "Decimal"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FACT_DINA_COMERCIALES_GNC",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": [
+                "SELECT *",
+                "FROM LOGISTIKA.VW_FACT_DINA_COMERCIALES_GNC"
+              ],
+              "dataSource": "ORCL - GNC y ADN"
+            },
+            "annotations": [
+              {
+                "name": "QueryEditorSerialization",
+                "value": [
+                  "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+                  "FROM LOGISTIKA.VW_FACT_DINA_COMERCIALES_GNC</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+                ]
+              }
+            ]
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": [
+              "SELECT *",
+              "FROM LOGISTIKA.VW_FACT_DINA_COMERCIALES_GNC"
+            ]
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "FACT_DINA_COMERCIALES_GNC"
+          },
+          {
+            "name": "QueryEditorSerialization",
+            "value": [
+              "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+              "FROM LOGISTIKA.VW_FACT_DINA_COMERCIALES_GNC</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "FACT_DINA_COMERCIALES_ADN",
+        "columns": [
+          {
+            "name": "DINAMICA_ID",
+            "dataType": "double",
+            "sourceColumn": "DINAMICA_ID",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "NOMBRE",
+            "dataType": "string",
+            "sourceColumn": "NOMBRE",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "TIENE_CASHBACK",
+            "dataType": "string",
+            "sourceColumn": "TIENE_CASHBACK",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "ES_PROGRAMA_LEALTAD",
+            "dataType": "string",
+            "sourceColumn": "ES_PROGRAMA_LEALTAD",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "NOMBRE_DINAMICA",
+            "dataType": "string",
+            "sourceColumn": "NOMBRE_DINAMICA",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "FECHA_INICIO",
+            "dataType": "dateTime",
+            "sourceColumn": "FECHA_INICIO",
+            "formatString": "General Date",
+            "sourceProviderType": "Date"
+          },
+          {
+            "name": "FECHA_FIN",
+            "dataType": "dateTime",
+            "sourceColumn": "FECHA_FIN",
+            "formatString": "General Date",
+            "sourceProviderType": "Date"
+          },
+          {
+            "name": "SKU_INTERNO",
+            "dataType": "double",
+            "sourceColumn": "SKU_INTERNO",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "DESCUENTO_CLIENTE",
+            "dataType": "double",
+            "sourceColumn": "DESCUENTO_CLIENTE",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "DESCUENTO_VM",
+            "dataType": "double",
+            "sourceColumn": "DESCUENTO_VM",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "DESCUENTO_PROVEEDOR",
+            "dataType": "double",
+            "sourceColumn": "DESCUENTO_PROVEEDOR",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "LIFT_UNIDAD",
+            "dataType": "double",
+            "sourceColumn": "LIFT_UNIDAD",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "LIFT_QUETZALES_SN_IVA",
+            "dataType": "double",
+            "sourceColumn": "LIFT_QUETZALES_SN_IVA",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "LIFT_UNIDAD_CALCULADO",
+            "dataType": "double",
+            "sourceColumn": "LIFT_UNIDAD_CALCULADO",
+            "sourceProviderType": "Decimal"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FACT_DINA_COMERCIALES_ADN",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": [
+                "SELECT *",
+                "FROM ARCA.VW_FACT_DINA_COMERCIALES_ADN"
+              ],
+              "dataSource": "ORCL - GNC y ADN"
+            },
+            "annotations": [
+              {
+                "name": "QueryEditorSerialization",
+                "value": [
+                  "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+                  "FROM ARCA.VW_FACT_DINA_COMERCIALES_ADN</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+                ]
+              }
+            ]
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": [
+              "SELECT *",
+              "FROM ARCA.VW_FACT_DINA_COMERCIALES_ADN"
+            ]
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "FACT_DINA_COMERCIALES_ADN"
+          },
+          {
+            "name": "QueryEditorSerialization",
+            "value": [
+              "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+              "FROM ARCA.VW_FACT_DINA_COMERCIALES_ADN</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "DIM_SKU_GNC",
+        "columns": [
+          {
+            "name": "SKU",
+            "dataType": "string",
+            "sourceColumn": "SKU",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "SKU_INTERNO",
+            "dataType": "double",
+            "sourceColumn": "SKU_INTERNO",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "DESCRIPCION",
+            "dataType": "string",
+            "sourceColumn": "DESCRIPCION",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "CODIGO_BARRAS",
+            "dataType": "string",
+            "sourceColumn": "CODIGO_BARRAS",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "PRECIO_BASE",
+            "dataType": "double",
+            "sourceColumn": "PRECIO_BASE",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "CST_PROMEDIO_O_ULTI_COSTO",
+            "dataType": "double",
+            "sourceColumn": "CST_PROMEDIO_O_ULTI_COSTO",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "COMPRABLE",
+            "dataType": "string",
+            "sourceColumn": "COMPRABLE",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "VENDIBLE",
+            "dataType": "string",
+            "sourceColumn": "VENDIBLE",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "ACTIVO",
+            "dataType": "string",
+            "sourceColumn": "ACTIVO",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "SKU_PADRE",
+            "dataType": "double",
+            "sourceColumn": "SKU_PADRE",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "SKU_ALTERNO_PADRE",
+            "dataType": "string",
+            "sourceColumn": "SKU_ALTERNO_PADRE",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "DESCRIPCION_PADRE",
+            "dataType": "string",
+            "sourceColumn": "DESCRIPCION_PADRE",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "NIVEL_1",
+            "dataType": "string",
+            "sourceColumn": "NIVEL_1",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "ID_NIVEL_1",
+            "dataType": "double",
+            "sourceColumn": "ID_NIVEL_1",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "NIVEL_2",
+            "dataType": "string",
+            "sourceColumn": "NIVEL_2",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "ID_NIVEL_2",
+            "dataType": "double",
+            "sourceColumn": "ID_NIVEL_2",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "NIVEL_3",
+            "dataType": "string",
+            "sourceColumn": "NIVEL_3",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "ID_NIVEL_3",
+            "dataType": "double",
+            "sourceColumn": "ID_NIVEL_3",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "NIVEL_4",
+            "dataType": "string",
+            "sourceColumn": "NIVEL_4",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "ID_NIVEL_4",
+            "dataType": "double",
+            "sourceColumn": "ID_NIVEL_4",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "NIVEL_5",
+            "dataType": "string",
+            "sourceColumn": "NIVEL_5",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "ID_NIVEL_5",
+            "dataType": "double",
+            "sourceColumn": "ID_NIVEL_5",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "ID_PROVEEDOR",
+            "dataType": "double",
+            "sourceColumn": "ID_PROVEEDOR",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "CLASIFICACION_ABC",
+            "dataType": "string",
+            "sourceColumn": "CLASIFICACION_ABC",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "TIPIFICACION",
+            "dataType": "string",
+            "sourceColumn": "TIPIFICACION",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "ID_TIPIFICACION",
+            "dataType": "double",
+            "sourceColumn": "ID_TIPIFICACION",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "FECHA_PRIMER_INGRESO",
+            "dataType": "dateTime",
+            "sourceColumn": "FECHA_PRIMER_INGRESO",
+            "formatString": "General Date",
+            "sourceProviderType": "Date"
+          },
+          {
+            "name": "FECHA_ULTIMO_INGRESO",
+            "dataType": "dateTime",
+            "sourceColumn": "FECHA_ULTIMO_INGRESO",
+            "formatString": "General Date",
+            "sourceProviderType": "Date"
+          },
+          {
+            "name": "MARCA",
+            "dataType": "string",
+            "sourceColumn": "MARCA",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "FABRICANTE",
+            "dataType": "string",
+            "sourceColumn": "FABRICANTE",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "PAIS_ORIGEN",
+            "dataType": "string",
+            "sourceColumn": "PAIS_ORIGEN",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "ALTO_UNIDAD",
+            "dataType": "double",
+            "sourceColumn": "ALTO_UNIDAD",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "ANCHO_UNIDAD",
+            "dataType": "double",
+            "sourceColumn": "ANCHO_UNIDAD",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "PROFUNDIDAD_UNIDAD",
+            "dataType": "double",
+            "sourceColumn": "PROFUNDIDAD_UNIDAD",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "UNIDAD_PESO_KG",
+            "dataType": "double",
+            "sourceColumn": "UNIDAD_PESO_KG",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "CONTENIDO_POR_UNIDAD",
+            "dataType": "double",
+            "sourceColumn": "CONTENIDO_POR_UNIDAD",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "PRESENTACION_PRODUCTO",
+            "dataType": "string",
+            "sourceColumn": "PRESENTACION_PRODUCTO",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "EMPAQUE",
+            "dataType": "string",
+            "sourceColumn": "EMPAQUE",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "UNIDAD_MEDIDA",
+            "dataType": "string",
+            "sourceColumn": "UNIDAD_MEDIDA",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "SABOR",
+            "dataType": "string",
+            "sourceColumn": "SABOR",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "COLOR",
+            "dataType": "string",
+            "sourceColumn": "COLOR",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "OLOR",
+            "dataType": "string",
+            "sourceColumn": "OLOR",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "MOQ_ATRIBUTOS",
+            "dataType": "double",
+            "sourceColumn": "MOQ_ATRIBUTOS",
+            "sourceProviderType": "Decimal"
+          },
+          {
+            "name": "CANAL",
+            "dataType": "string",
+            "sourceColumn": "CANAL",
+            "sourceProviderType": "VarChar"
+          },
+          {
+            "name": "MOQ_SKU",
+            "dataType": "double",
+            "sourceColumn": "MOQ_SKU",
+            "sourceProviderType": "Decimal"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DIM_SKU_GNC",
+            "dataView": "full",
+            "source": {
+              "type": "query",
+              "query": [
+                "SELECT *",
+                "FROM LOGISTIKA.VW_DIM_SKU_GNC"
+              ],
+              "dataSource": "ORCL - GNC y ADN"
+            },
+            "annotations": [
+              {
+                "name": "QueryEditorSerialization",
+                "value": [
+                  "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+                  "FROM LOGISTIKA.VW_DIM_SKU_GNC</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+                ]
+              }
+            ]
+          }
+        ],
+        "annotations": [
+          {
+            "name": "_TM_ExtProp_QueryDefinition",
+            "value": [
+              "SELECT *",
+              "FROM LOGISTIKA.VW_DIM_SKU_GNC"
+            ]
+          },
+          {
+            "name": "_TM_ExtProp_DbTableName",
+            "value": "DIM_SKU_GNC"
+          },
+          {
+            "name": "QueryEditorSerialization",
+            "value": [
+              "<?xml version=\"1.0\" encoding=\"UTF-16\"?><Gemini xmlns=\"QueryEditorSerialization\"><AnnotationContent><![CDATA[<RSQueryCommandText>SELECT *",
+              "FROM LOGISTIKA.VW_DIM_SKU_GNC</RSQueryCommandText><RSQueryCommandType>Text</RSQueryCommandType><RSQueryDesignState></RSQueryDesignState>]]></AnnotationContent></Gemini>"
+            ]
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "0c7b9024-bbd6-4ec0-8617-f327327ad9d9",
+        "fromTable": "FACT_COMPRAS_ADN",
+        "fromColumn": "BODEGA",
+        "toTable": "DIM_TIENDA_ADN",
+        "toColumn": "BODEGA"
+      },
+      {
+        "name": "ba494556-de66-4c15-89a5-56ad463f98d9",
+        "fromTable": "FACT_COMPRAS_ADN",
+        "fromColumn": "SKU_INTERNO",
+        "toTable": "DIM_SKU_ADN",
+        "toColumn": "SKU_INTERNO"
+      },
+      {
+        "name": "bd2e84e4-531c-40b8-a3fc-ac2b4e31f91d",
+        "fromTable": "FACT_INVENTARIO_GNC",
+        "fromColumn": "BODEGA",
+        "toTable": "DIM_TIENDA_GNC",
+        "toColumn": "BODEGA"
+      },
+      {
+        "name": "aa1c0f93-dfe4-4fd3-9e7b-4e8747ea7dce",
+        "fromTable": "FACT_INVENTARIO_ADN",
+        "fromColumn": "BODEGA",
+        "toTable": "DIM_TIENDA_ADN",
+        "toColumn": "BODEGA"
+      },
+      {
+        "name": "b16d8bb8-f776-4e04-975b-3d9f35915d29",
+        "fromTable": "FACT_INVENTARIO_ADN",
+        "fromColumn": "SKU_INTERNO",
+        "toTable": "DIM_SKU_ADN",
+        "toColumn": "SKU_INTERNO"
+      },
+      {
+        "name": "35177f7a-e0d7-42b1-88af-43936bf4780d",
+        "fromTable": "FACT_INVENTARIO_ADN",
+        "fromColumn": "FECHA",
+        "toTable": "DIM_PERIODO",
+        "toColumn": "FECHA"
+      },
+      {
+        "name": "91430c59-dcb4-49fb-bcf4-9862f522bc4b",
+        "fromTable": "FACT_INVENTARIO_GNC",
+        "fromColumn": "FECHA",
+        "toTable": "DIM_PERIODO",
+        "toColumn": "FECHA"
+      },
+      {
+        "name": "8e817d94-31af-42bf-82db-71a7a121cb7f",
+        "fromTable": "FACT_COMPRAS_ADN",
+        "fromColumn": "FECHA",
+        "toTable": "DIM_PERIODO",
+        "toColumn": "FECHA"
+      },
+      {
+        "name": "c2bf5718-ee6b-4278-9861-1829e240b38b",
+        "fromTable": "FACT_COMPRAS_GNC",
+        "fromColumn": "FECHA",
+        "toTable": "DIM_PERIODO",
+        "toColumn": "FECHA"
+      },
+      {
+        "name": "a32c9195-2edf-442b-a868-d90a837d6ab0",
+        "fromTable": "DIM_SKU_ADN",
+        "fromColumn": "ID_PROVEEDOR",
+        "toTable": "DIM_PROVEEDOR_ADN",
+        "toColumn": "ID"
+      },
+      {
+        "name": "16a774b7-4c43-4b30-99c6-24c9c847c171",
+        "fromTable": "FACT_INDICADORES_CONSOLIDADOS_ADN",
+        "fromColumn": "FECHA",
+        "toTable": "DIM_PERIODO",
+        "toColumn": "FECHA"
+      },
+      {
+        "name": "26740fdc-747c-4b23-84e0-c1bc6276b5c5",
+        "fromTable": "FACT_INDICADORES_CONSOLIDADOS_ADN",
+        "fromColumn": "BODEGA",
+        "toTable": "DIM_TIENDA_ADN",
+        "toColumn": "BODEGA"
+      },
+      {
+        "name": "70b39897-6305-4e1a-b2dd-bf3bd907ecee",
+        "fromTable": "FACT_INDICADORES_CONSOLIDADOS_GNC",
+        "fromColumn": "FECHA",
+        "toTable": "DIM_PERIODO",
+        "toColumn": "FECHA"
+      },
+      {
+        "name": "9b85ef22-7b1e-443d-a889-0f300331daea",
+        "fromTable": "FACT_INDICADORES_CONSOLIDADOS_GNC",
+        "fromColumn": "BODEGA",
+        "toTable": "DIM_TIENDA_GNC",
+        "toColumn": "BODEGA"
+      },
+      {
+        "name": "20057615-15b6-4d13-986e-0fef57e659f3",
+        "fromTable": "FACT_PROYECCION_GNC",
+        "fromColumn": "FECHA",
+        "toTable": "DIM_PERIODO",
+        "toColumn": "FECHA"
+      },
+      {
+        "name": "3b1fe3ef-e199-4607-a140-b803e7274769",
+        "fromTable": "FACT_PRESUPUESTO_GNC",
+        "fromColumn": "BODEGA",
+        "toTable": "DIM_TIENDA_GNC",
+        "toColumn": "BODEGA"
+      },
+      {
+        "name": "53e22821-16d6-4d5e-8c4c-f787116440ba",
+        "fromTable": "FACT_PROYECCION_GNC",
+        "fromColumn": "BODEGA",
+        "toTable": "DIM_TIENDA_GNC",
+        "toColumn": "BODEGA"
+      },
+      {
+        "name": "1e62041d-2454-4b13-9f77-a88fd23ebd70",
+        "fromTable": "FACT_PRESUPUESTO_ADN",
+        "fromColumn": "BODEGA",
+        "toTable": "DIM_TIENDA_ADN",
+        "toColumn": "BODEGA"
+      },
+      {
+        "name": "1455b0a3-2537-4463-af39-b7b898a90519",
+        "fromTable": "FACT_PROYECCION_ADN",
+        "fromColumn": "FECHA",
+        "toTable": "DIM_PERIODO",
+        "toColumn": "FECHA"
+      },
+      {
+        "name": "d7c37409-10ab-40d4-a646-278f8fc53fa4",
+        "fromTable": "FACT_PROYECCION_ADN",
+        "fromColumn": "BODEGA",
+        "toTable": "DIM_TIENDA_ADN",
+        "toColumn": "BODEGA"
+      },
+      {
+        "name": "81dc4be6-bb0a-43f0-83f8-3dd4d6c89e5a",
+        "fromTable": "FACT_CEROS_GNC",
+        "fromColumn": "FECHA",
+        "toTable": "DIM_PERIODO",
+        "toColumn": "FECHA"
+      },
+      {
+        "name": "19d5895f-a578-4530-9263-c8d07dba3d56",
+        "fromTable": "FACT_CEROS_GNC",
+        "fromColumn": "BODEGA",
+        "toTable": "DIM_TIENDA_GNC",
+        "toColumn": "BODEGA"
+      },
+      {
+        "name": "6ade0f26-591b-44ab-9d21-53c4299d72d4",
+        "fromTable": "FACT_CEROS_ADN",
+        "fromColumn": "FECHA",
+        "toTable": "DIM_PERIODO",
+        "toColumn": "FECHA"
+      },
+      {
+        "name": "fbe42ece-4f44-4f2f-b6ce-e0a9ea0467a5",
+        "fromTable": "FACT_CEROS_ADN",
+        "fromColumn": "BODEGA",
+        "toTable": "DIM_TIENDA_ADN",
+        "toColumn": "BODEGA"
+      },
+      {
+        "name": "e4c752f8-3e70-4479-bd3c-37ca287bcb30",
+        "fromTable": "FACT_CEROS_ADN",
+        "fromColumn": "SKU",
+        "toTable": "DIM_SKU_ADN",
+        "toColumn": "SKU_INTERNO"
+      },
+      {
+        "name": "4485e116-4b0d-4c87-8c44-5a4fa3c9c9c2",
+        "fromTable": "FACT_SKUS_X_SURTIDO_ADN",
+        "fromColumn": "SKU_INTERNO",
+        "toTable": "DIM_SKU_ADN",
+        "toColumn": "SKU_INTERNO"
+      },
+      {
+        "name": "eabcdab2-24d4-4996-a53a-3cfe7b5f8a40",
+        "fromTable": "FACT_VENTAS_GNC",
+        "fromColumn": "FECHA",
+        "toTable": "DIM_PERIODO",
+        "toColumn": "FECHA"
+      },
+      {
+        "name": "5a66a1d9-6640-44fd-90f7-4de8de5d07c3",
+        "fromTable": "FACT_VENTAS_GNC",
+        "fromColumn": "BODEGA",
+        "toTable": "DIM_TIENDA_GNC",
+        "toColumn": "BODEGA"
+      },
+      {
+        "name": "ae4c1f1a-0893-483f-b6d4-41e504049998",
+        "fromTable": "FACT_VENTAS_ADN",
+        "fromColumn": "FECHA",
+        "toTable": "DIM_PERIODO",
+        "toColumn": "FECHA"
+      },
+      {
+        "name": "99c5f56c-ab6c-42d3-a770-78c61694d55e",
+        "fromTable": "FACT_VENTAS_ADN",
+        "fromColumn": "BODEGA",
+        "toTable": "DIM_TIENDA_ADN",
+        "toColumn": "BODEGA"
+      },
+      {
+        "name": "15089dc2-2b57-4ed6-b764-30f460b4ea06",
+        "fromTable": "FACT_VENTAS_ADN",
+        "fromColumn": "SKU",
+        "toTable": "DIM_SKU_ADN",
+        "toColumn": "SKU_INTERNO"
+      },
+      {
+        "name": "8addb0da-e3ae-45e8-860e-221fa208f65d",
+        "fromTable": "FACT_DINA_COMERCIALES_ADN",
+        "fromColumn": "SKU_INTERNO",
+        "toTable": "DIM_SKU_ADN",
+        "toColumn": "SKU_INTERNO"
+      },
+      {
+        "name": "870ac409-dcc9-4fea-87c9-216dfcb2d08f",
+        "fromTable": "FACT_VENTAS_GNC",
+        "fromColumn": "SKU",
+        "toTable": "DIM_SKU_GNC",
+        "toColumn": "SKU_INTERNO"
+      },
+      {
+        "name": "d48017c8-f483-4f41-afd3-12b3763f3bfe",
+        "fromTable": "FACT_COMPRAS_GNC",
+        "fromColumn": "SKU_INTERNO",
+        "toTable": "DIM_SKU_GNC",
+        "toColumn": "SKU_INTERNO"
+      },
+      {
+        "name": "13db8732-3bf5-420c-a564-d861c6c5a43f",
+        "fromTable": "FACT_SKUS_X_SURTIDO_GNC",
+        "fromColumn": "SKU_INTERNO",
+        "toTable": "DIM_SKU_GNC",
+        "toColumn": "SKU_INTERNO"
+      },
+      {
+        "name": "e38515cd-22b6-46d6-b397-ac7368d763f7",
+        "fromTable": "FACT_INVENTARIO_GNC",
+        "fromColumn": "SKU_INTERNO",
+        "toTable": "DIM_SKU_GNC",
+        "toColumn": "SKU_INTERNO"
+      },
+      {
+        "name": "f7b28ad3-f4a7-4172-8f41-627eb9464081",
+        "fromTable": "DIM_SKU_GNC",
+        "fromColumn": "ID_PROVEEDOR",
+        "toTable": "DIM_PROVEEDOR_GNC",
+        "toColumn": "ID"
+      },
+      {
+        "name": "7a5e01e8-6e61-48ff-8c33-700db46c0644",
+        "fromTable": "FACT_DINA_COMERCIALES_GNC",
+        "fromColumn": "SKU_INTERNO",
+        "toTable": "DIM_SKU_GNC",
+        "toColumn": "SKU_INTERNO"
+      },
+      {
+        "name": "eb40390d-7388-4d9a-ae80-43036cd7265c",
+        "fromTable": "FACT_CEROS_GNC",
+        "fromColumn": "SKU",
+        "toTable": "DIM_SKU_GNC",
+        "toColumn": "SKU_INTERNO"
+      }
+    ],
+    "annotations": [
+      {
+        "name": "ClientCompatibilityLevel",
+        "value": "400"
+      }
+    ]
+  },
+  "id": "SemanticModel"
+}
